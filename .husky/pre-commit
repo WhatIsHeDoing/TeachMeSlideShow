@@ -1,1 +1,4 @@
 pnpm exec lint-staged
+if git diff --cached --name-only | grep -q "^\.github/workflows/"; then
+    pnpm run lint:actions
+fi
