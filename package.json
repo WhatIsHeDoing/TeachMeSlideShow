@@ -51,6 +51,7 @@
     "build": "tsc && vite build",
     "ci": "run-s build lint migrate spellcheck test",
     "lint": "biome check",
+    "lint:actions": "actionlint && zizmor --no-progress .github/workflows/ && pinact run --fix=false --no-api",
     "lint:fix": "biome check --write",
     "migrate": "biome migrate --write",
     "serve": "vite preview",
