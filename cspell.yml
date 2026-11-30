@@ -13,5 +13,7 @@ language: en-GB,en
 useGitignore: true
 words:
     - cooldown
+    - pinact
     - swipeable
     - Vite
+    - zizmor
